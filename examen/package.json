@@ -1,5 +1,0 @@
-{
-  "name": "examen-en-linea",
-  "private": true,
-  "engines": { "node": ">=18" }
-}
